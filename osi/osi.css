@@ -39,3 +39,29 @@
 .osi-page [id]{scroll-margin-top:100px}
 @media(min-width:921px) and (max-width:1200px){.topbar .nav .osi-nav-link{padding-inline:0}.topbar .nav:has(.osi-nav-link){gap:10px}}
 @media(max-width:650px){.osi-opening .osi-banner{border-radius:6px}.osi-banner-mobile{display:block;margin:14px auto 0;text-align:center;max-width:480px;color:#dce9f1;padding:0 8px}.osi-banner-mobile strong{color:#f4ca74;font-size:19px;display:block;margin-bottom:8px}.osi-banner-mobile p{font-size:14px;line-height:1.55;margin:8px 0}.osi-banner-mobile .button{margin-top:8px;white-space:normal}.osi-page .osi-identity{grid-template-columns:1fr}.osi-page .osi-emblem-gold{max-width:230px;margin:auto;grid-row:1}.osi-page .osi-labs{grid-template-columns:1fr}.osi-page .osi-header-links{gap:8px 14px}.osi-page .osi-header-links a{font-size:12px}}
+
+/* Asset-aware rendering: missing uploads never create broken visual controls. */
+.osi-opening-fallback{display:block;max-width:880px;margin:16px auto;text-align:center;padding:22px;color:#dce9f1}
+.osi-opening-fallback strong{font-size:clamp(24px,4vw,44px);color:#f4ca74;display:block;margin-bottom:14px}
+.osi-opening-fallback p{font-size:clamp(14px,1.7vw,18px);line-height:1.6;margin:12px 0}
+.osi-opening-fallback .button{margin-top:14px}
+@media(min-width:651px){.osi-artwork-loaded .osi-opening-fallback{display:none}}
+.osi-page .osi-identity:not(.has-emblem){grid-template-columns:1fr}
+.osi-page .osi-identity:not(.has-emblem)>div{max-width:900px}
+.marie-page .marie-wrap{max-width:1000px;margin-inline:auto}
+.marie-page .marie-intro{text-align:center;max-width:780px;margin-inline:auto}
+.marie-page .marie-intro h1{font-size:clamp(32px,5vw,52px)}
+.marie-page .marie-title{font-weight:700;color:#e7f3f8;font-size:20px}
+.marie-page .marie-contact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.marie-page .marie-contact-grid a{white-space:normal;overflow-wrap:anywhere;text-align:center;min-height:54px}
+.marie-page .marie-contact-grid .primary{grid-column:1/-1}
+.marie-page .marie-contact-detail{overflow-wrap:anywhere;margin-top:18px}
+.marie-page .marie-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:24px auto;max-width:800px}
+.marie-page .marie-cards figure{margin:0;min-width:0}
+.marie-page .marie-cards a{display:block;overflow:hidden;border-radius:12px;border:1px solid #31586e}
+.marie-page .marie-cards img{display:block;width:100%;height:auto;aspect-ratio:1275/2022;object-fit:contain}
+.marie-page .marie-cards figcaption{font-size:14px;color:#bed3df;text-align:center;margin-top:10px}
+.marie-page .marie-downloads{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:24px auto}
+.marie-page .marie-downloads a{white-space:normal}
+.marie-page .marie-brandline{color:#f4ca74;font-weight:700;margin-top:24px}
+@media(max-width:650px){.marie-page .marie-contact-grid{grid-template-columns:1fr}.marie-page .marie-cards{gap:10px}.marie-page .marie-contact-grid .primary{grid-column:auto}.marie-page .marie-downloads a{width:100%;text-align:center}}
