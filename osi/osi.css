@@ -65,3 +65,33 @@
 .marie-page .marie-downloads a{white-space:normal}
 .marie-page .marie-brandline{color:#f4ca74;font-weight:700;margin-top:24px}
 @media(max-width:650px){.marie-page .marie-contact-grid{grid-template-columns:1fr}.marie-page .marie-cards{gap:10px}.marie-page .marie-contact-grid .primary{grid-column:auto}.marie-page .marie-downloads a{width:100%;text-align:center}}
+
+/* R006d — chronological research posters and public evidence. Scoped to the OSI research page. */
+.osi-milestones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);margin-top:28px}
+.osi-milestone{min-width:0;display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:14px;border:1px solid #66502d;border-radius:12px;background:#0b2032}
+.osi-milestone-label{font-size:17px;font-weight:700;color:#f4ca74}
+.osi-page .osi-milestone-date{color:#edc66d;font-size:13px;margin:0}
+.osi-milestone figure{margin:0}
+.osi-milestone figure a{display:block;overflow:hidden;border-radius:7px;border:1px solid #82652c}
+.osi-milestone img{display:block;width:100%;height:auto;aspect-ratio:1055/1491;object-fit:contain}
+.osi-page .osi-milestone h3{font-size:20px;line-height:1.35;margin:4px 0 0}
+.osi-page .osi-milestone p:not(.osi-milestone-date){font-size:14px;line-height:1.65;margin:0}
+.osi-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px 0}
+.osi-stats>div{display:flex;flex-direction:column;gap:5px;text-align:center;padding:18px 10px;border:1px solid #66502d;border-radius:10px;background:#0c2335}
+.osi-stats strong{font-size:clamp(26px,3.6vw,40px);color:#f4ca74;line-height:1.1}
+.osi-stats span{color:#bed3df;font-size:14px}
+.osi-evidence{margin-top:36px}
+.osi-evidence h3{color:#f4ca74;font-size:clamp(24px,3vw,32px)}
+.osi-evidence-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0}
+.osi-evidence-file{display:flex;flex-direction:column;gap:12px;min-width:0;border:1px solid #66502d;border-radius:12px;padding:20px;background:#0c2335}
+.osi-evidence-file h4{font-size:21px;color:#f4ca74;margin:0;line-height:1.35}
+.osi-page .osi-evidence-file p{margin:0;font-size:14px}
+.osi-page .osi-evidence-file .osi-file-meta{font-size:12px;color:#edc66d}
+.osi-evidence-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.osi-evidence-actions a{white-space:normal;text-align:center}
+.osi-evidence-file details{font-size:12px;color:#bed3df}
+.osi-evidence-file summary{cursor:pointer;color:#edc66d}
+.osi-evidence-file code{display:block;margin-top:8px;overflow-wrap:anywhere;font-size:11px}
+.osi-page .osi-evidence-note{font-size:14px}
+@media(max-width:1050px){.osi-milestones{grid-template-columns:repeat(2,minmax(0,1fr))}.osi-evidence-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.osi-milestones{grid-template-columns:1fr}.osi-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.osi-evidence-actions a{flex:1}.osi-milestone{padding:12px}}
