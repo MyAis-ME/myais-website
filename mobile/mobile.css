@@ -18,8 +18,8 @@
 .mam-release .mam-release-meta{font-size:13px;color:#afc8d5;margin:0 0 18px}
 .mam-download{display:flex;align-items:center;gap:13px;padding:12px;border:1px solid #3cbed4;border-radius:13px;background:#123d52;transition:background .18s,border-color .18s;min-width:0;color:#edfaff}
 .mam-download:hover{background:#194e63;border-color:#7de7f2}
-.mam-app-icon{flex:0 0 68px;width:68px;height:68px;display:grid;place-items:center;border-radius:15px;border:1px solid #28566d;background:#071b2a;overflow:hidden}
-.mam-app-icon img{display:block;width:76px;height:76px;max-width:none;object-fit:contain;transform:translateY(-3px)}
+.mam-app-icon{flex:0 0 68px;width:68px;height:68px;position:relative;border-radius:15px;border:1px solid #28566d;background:#071b2a;overflow:hidden}
+.mam-app-icon img{position:absolute;display:block;left:50%;top:50%;width:86%;height:auto;max-width:none;object-fit:contain;transform:translate(-50%,-54%)}
 .mam-download-label{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px;line-height:1.28}
 .mam-download-label strong{font-size:clamp(16px,1.8vw,20px);color:#ecfaff}
 .mam-download-label small{font-size:12px;color:#bdd8e4;font-weight:500}
@@ -52,4 +52,4 @@
 .mam-home .offline-proof-grid img{max-height:500px;object-fit:contain}
 .mam-home .use-case-grid>div{min-height:0}
 @media(max-width:850px){.mam-page .mam-hero-grid,.mam-home .mam-home-grid{grid-template-columns:1fr}.mam-page .mam-proof-grid{gap:12px}.mam-page .mam-top-links{gap:12px}}
-@media(max-width:650px){.mam-page .mam-wrap{width:calc(100% - 32px)}.mam-page .mam-top-links{font-size:12px}.mam-page .brand{min-width:0}.mam-page .brand-type small{display:none}.mam-page .header-inner{gap:12px}.mam-page .mam-proof-grid{grid-template-columns:1fr}.mam-page .mam-proof-grid figure{width:100%;max-width:370px;margin-inline:auto}.mam-page .mam-steps{grid-template-columns:1fr}.mam-page .mam-hero{padding-top:32px}.mam-app-icon{flex-basis:58px;width:58px;height:58px}.mam-app-icon img{width:66px;height:66px}.mam-download{padding:10px;gap:10px}.mam-page .mam-vision,.mam-home .mam-vision{font-size:17px}}
+@media(max-width:650px){.mam-page .mam-wrap{width:calc(100% - 32px)}.mam-page .mam-top-links{font-size:12px}.mam-page .brand{min-width:0}.mam-page .brand-type small{display:none}.mam-page .header-inner{gap:12px}.mam-page .mam-proof-grid{grid-template-columns:1fr}.mam-page .mam-proof-grid figure{width:100%;max-width:370px;margin-inline:auto}.mam-page .mam-steps{grid-template-columns:1fr}.mam-page .mam-hero{padding-top:32px}.mam-app-icon{flex-basis:58px;width:58px;height:58px}.mam-download{padding:10px;gap:10px}.mam-page .mam-vision,.mam-home .mam-vision{font-size:17px}}
