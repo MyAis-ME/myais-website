@@ -1,0 +1,55 @@
+/* MyAi Mobile — scoped presentation for download page and homepage section. */
+.mam-page,.mam-home{color:#edf8ff}
+.mam-page .mam-wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+.mam-page .mam-top-links{display:flex;align-items:center;gap:22px;font-size:13px;color:#c6dfe8;font-weight:700}
+.mam-page .mam-top-links a:hover{color:var(--cyan)}
+.mam-page .mam-hero,.mam-home .mam-home-lead{background:radial-gradient(ellipse at 85% 22%,rgba(26,213,231,.10),transparent 55%)}
+.mam-page .mam-hero{padding:clamp(36px,6vw,76px) 0}
+.mam-page .mam-hero-grid,.mam-home .mam-home-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);align-items:center;gap:clamp(24px,4vw,58px)}
+.mam-page .mam-kicker,.mam-home .mam-kicker{color:var(--cyan2);font-size:12px;letter-spacing:.12em;font-weight:700}
+.mam-page h1,.mam-home .mam-home-title{font-size:clamp(38px,5vw,64px);line-height:1.07;letter-spacing:-.05em;margin:14px 0 18px}
+.mam-page h1 span,.mam-home .mam-home-title span{color:var(--cyan2)}
+.mam-page p,.mam-home .mam-copy{color:#b9d0dc;line-height:1.75}
+.mam-page .mam-vision,.mam-home .mam-vision{color:#eefaff;font-weight:700;font-size:clamp(17px,2vw,21px);margin:0 0 12px}
+.mam-page .mam-tags,.mam-home .mam-tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.mam-page .mam-tags span,.mam-home .mam-tags span{border:1px solid #2b5469;padding:5px 11px;border-radius:99px;font-size:12px;color:#c2e5ee;background:#102a3b}
+.mam-page .mam-release,.mam-home .mam-release{padding:clamp(18px,3vw,28px);background:linear-gradient(145deg,#103149,#0a2031);border:1px solid #32647a;border-radius:18px;box-shadow:0 20px 50px #0002;min-width:0}
+.mam-release h2,.mam-release h3{font-size:23px;margin:0 0 8px;color:#eefaff}
+.mam-release .mam-release-meta{font-size:13px;color:#afc8d5;margin:0 0 18px}
+.mam-download{display:flex;align-items:center;gap:13px;padding:12px;border:1px solid #3cbed4;border-radius:13px;background:#123d52;transition:background .18s,border-color .18s;min-width:0;color:#edfaff}
+.mam-download:hover{background:#194e63;border-color:#7de7f2}
+.mam-app-icon{flex:0 0 68px;width:68px;height:68px;display:grid;place-items:center;border-radius:15px;border:1px solid #28566d;background:#071b2a;overflow:hidden}
+.mam-app-icon img{display:block;width:76px;height:76px;max-width:none;object-fit:contain;transform:translateY(-3px)}
+.mam-download-label{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px;line-height:1.28}
+.mam-download-label strong{font-size:clamp(16px,1.8vw,20px);color:#ecfaff}
+.mam-download-label small{font-size:12px;color:#bdd8e4;font-weight:500}
+.mam-download-arrow{color:#6ce3ef;flex:0 0 24px}
+.mam-release .mam-licence{margin-top:17px;display:flex;flex-direction:column;gap:10px}
+.mam-release .mam-licence .button{white-space:normal;text-align:center}
+.mam-release .mam-licence p,.mam-release .mam-release-note{font-size:13px;line-height:1.6;color:#b9d0dc}
+.mam-page .mam-release details{border-top:1px solid #31586c;margin-top:19px;padding-top:13px;font-size:13px;color:#c6dfe8}
+.mam-page .mam-release summary{cursor:pointer;font-weight:700;color:#7ce3ee}
+.mam-page .mam-release details p{font-size:12px;margin-top:10px;overflow-wrap:anywhere}
+.mam-page .mam-release details a,.mam-page .mam-textlink{color:#79e5ef;text-decoration:underline;text-underline-offset:3px}
+.mam-page .mam-release code{overflow-wrap:anywhere;word-break:break-word;font-size:12px}
+.mam-page .mam-section{padding:clamp(36px,5vw,68px) 0;border-top:1px solid #214256}
+.mam-page .mam-section h2{font-size:clamp(27px,3.8vw,42px);margin-bottom:14px}
+.mam-page .mam-section .mam-section-copy{max-width:900px}
+.mam-page .mam-proof-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:24px}
+.mam-page .mam-proof-grid figure{margin:0;min-width:0;padding:12px;border:1px solid #2b5064;border-radius:14px;background:#0b2234}
+.mam-page .mam-proof-grid a{display:block;border-radius:9px;overflow:hidden;background:#071725}
+.mam-page .mam-proof-grid img{width:100%;height:auto;max-height:510px;object-fit:contain;display:block}
+.mam-page .mam-proof-grid figcaption{padding:12px 3px 3px;font-size:14px;color:#d5ecf5}
+.mam-page .mam-proof-grid figcaption strong{display:block;color:#7ce3ee;font-size:16px;margin-bottom:4px}
+.mam-page .mam-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));list-style:none;padding:0;gap:12px;counter-reset:mamstep;margin:22px 0}
+.mam-page .mam-steps li{counter-increment:mamstep;display:flex;align-items:flex-start;gap:12px;padding:18px;border:1px solid #2b5064;border-radius:12px;background:#0b2234;color:#c6dce7;font-size:14px;line-height:1.65}
+.mam-page .mam-steps li:before{content:counter(mamstep,decimal-leading-zero);flex:0 0 32px;color:var(--cyan2);font-weight:700;font-size:19px}
+.mam-page .mam-security{font-size:14px;border-left:2px solid #4fb6cc;padding:10px 14px;background:#0b2234}
+.mam-page .mam-contact{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.mam-home .mam-home-lead{margin-bottom:32px}
+.mam-home .mam-release .mam-release-note{margin-top:14px}
+.mam-home .offline-proof{margin-top:28px}
+.mam-home .offline-proof-grid img{max-height:500px;object-fit:contain}
+.mam-home .use-case-grid>div{min-height:0}
+@media(max-width:850px){.mam-page .mam-hero-grid,.mam-home .mam-home-grid{grid-template-columns:1fr}.mam-page .mam-proof-grid{gap:12px}.mam-page .mam-top-links{gap:12px}}
+@media(max-width:650px){.mam-page .mam-wrap{width:calc(100% - 32px)}.mam-page .mam-top-links{font-size:12px}.mam-page .brand{min-width:0}.mam-page .brand-type small{display:none}.mam-page .header-inner{gap:12px}.mam-page .mam-proof-grid{grid-template-columns:1fr}.mam-page .mam-proof-grid figure{width:100%;max-width:370px;margin-inline:auto}.mam-page .mam-steps{grid-template-columns:1fr}.mam-page .mam-hero{padding-top:32px}.mam-app-icon{flex-basis:58px;width:58px;height:58px}.mam-app-icon img{width:66px;height:66px}.mam-download{padding:10px;gap:10px}.mam-page .mam-vision,.mam-home .mam-vision{font-size:17px}}
