@@ -68,3 +68,72 @@ installImageViewer();
 
 /* Site-wide suppression of the normal browser context menu. */
 document.addEventListener('contextmenu', (event) => event.preventDefault(), {capture:true});
+
+/* Optional website audience measurement. No Google request before consent. */
+(() => {
+  const id = 'G-JCCCDW9VR8';
+  const key = 'myais.analytics.consent.v1';
+  let choice = null;
+  try { choice = localStorage.getItem(key); } catch (_) {}
+  window['ga-disable-' + id] = choice !== 'yes';
+  function start() {
+    window['ga-disable-' + id] = false;
+    if (document.getElementById('myais-google-analytics')) return;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function(){ window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', id, {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+      page_location: location.origin + location.pathname,
+      page_referrer: document.referrer ? document.referrer.split(/[?#]/)[0] : ''
+    });
+    const tag = document.createElement('script');
+    tag.id = 'myais-google-analytics';
+    tag.async = true;
+    tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+    document.head.appendChild(tag);
+  }
+  const panel = document.createElement('section');
+  panel.setAttribute('aria-label', 'Website analytics preferences');
+  panel.style.cssText = 'position:fixed;bottom:12px;left:12px;right:12px;max-width:540px;z-index:9999;background:#10283b;color:#eef8ff;border:1px solid #52778b;border-radius:10px;padding:16px;box-shadow:0 4px 24px #0006;font:14px/1.5 system-ui,sans-serif';
+  const message = document.createElement('p');
+  message.style.margin = '0 0 12px';
+  message.textContent = 'MyAiS uses optional Google Analytics cookies to understand visitor countries and page usage. Google processes analytics data. You can decline or change your choice at any time.';
+  panel.appendChild(message);
+  const link = document.createElement('a');
+  link.href = 'https://policies.google.com/privacy';
+  link.textContent = 'Google privacy policy';
+  link.style.cssText = 'color:#b8e5ff;display:block;margin-bottom:12px';
+  panel.appendChild(link);
+  function button(label, action) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.textContent = label;
+    b.style.cssText = 'padding:8px 12px;margin:0 8px 0 0;border:1px solid #9cb7c7;border-radius:5px;background:#173b50;color:white;cursor:pointer;font:inherit';
+    b.addEventListener('click', action); return b;
+  }
+  function save(value) {
+    choice = value;
+    try { localStorage.setItem(key, value); } catch (_) {}
+    window['ga-disable-' + id] = value !== 'yes';
+    panel.hidden = true;
+    if (value === 'yes') start();
+    else {
+      for (const entry of document.cookie.split(';')) {
+        const name = entry.split('=')[0].trim();
+        if (/^_ga(?:_|$)/.test(name)) {
+          for (const domain of ['', '; domain=' + location.hostname, '; domain=.myais.ae']) {
+            document.cookie = name + '=; Max-Age=0; path=/' + domain;
+          }
+        }
+      }
+    }
+  }
+  panel.append(button('Allow analytics', () => save('yes')), button('Decline', () => save('no')));
+  panel.hidden = choice === 'yes' || choice === 'no';
+  document.body.appendChild(panel);
+  const settings = button('Analytics preferences', () => { panel.hidden = !panel.hidden; });
+  settings.style.cssText = 'background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit;padding:8px';
+  (document.querySelector('footer') || document.body).appendChild(settings);
+  if (choice === 'yes') start();
+})();
